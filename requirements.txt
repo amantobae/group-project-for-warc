@@ -1,0 +1,10 @@
+# third-party packages imported by scripts/ (versions used for the results in this repo)
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.18.1
+sentence-transformers==6.3.0
+umap-learn==0.6.0
+hdbscan==0.8.44
+bertopic==0.17.4
